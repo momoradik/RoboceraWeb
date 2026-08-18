@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Illustration of AMTrack production-management software dashboard">
+  <defs>
+    <linearGradient id="gP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="gc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <style>
+      .bar{transform-origin:bottom;animation:grow 2.4s ease-in-out infinite alternate}
+      .r2{animation-delay:.3s}.r3{animation-delay:.6s}.r4{animation-delay:.9s}
+      @keyframes grow{0%{transform:scaleY(.4)}100%{transform:scaleY(1)}}
+      .pip{animation:mv 3s linear infinite}@keyframes mv{0%{offset-distance:0%}100%{offset-distance:100%}}
+      .pulse{animation:pl 2s ease-in-out infinite}@keyframes pl{0%,100%{r:5;opacity:1}50%{r:8;opacity:.6}}
+    </style>
+  </defs>
+  <rect x="38" y="42" width="324" height="216" rx="16" fill="#ffffff" stroke="#e7ebf5" stroke-width="2"/>
+  <path d="M38 58 a16 16 0 0 1 16 -16 h292 a16 16 0 0 1 16 16 v18 h-324 z" fill="url(#gP)"/>
+  <circle cx="58" cy="58" r="4" fill="#fff" opacity=".9"/><circle cx="72" cy="58" r="4" fill="#fff" opacity=".7"/><circle cx="86" cy="58" r="4" fill="#fff" opacity=".5"/>
+  <!-- sidebar -->
+  <rect x="50" y="88" width="66" height="158" rx="9" fill="#eef1ff"/>
+  <g fill="#c7d2fe"><rect x="60" y="102" width="46" height="8" rx="4"/><rect x="60" y="120" width="38" height="8" rx="4"/><rect x="60" y="138" width="42" height="8" rx="4"/><rect x="60" y="156" width="34" height="8" rx="4"/></g>
+  <rect x="60" y="100" width="46" height="12" rx="6" fill="#6366f1" opacity=".25"/>
+  <!-- bar chart card -->
+  <rect x="126" y="88" width="108" height="92" rx="10" fill="#f7f9fe" stroke="#e7ebf5"/>
+  <g>
+    <rect class="bar" x="140" y="128" width="14" height="40" rx="4" fill="url(#gc)"/>
+    <rect class="bar r2" x="162" y="118" width="14" height="50" rx="4" fill="url(#gP)"/>
+    <rect class="bar r3" x="184" y="134" width="14" height="34" rx="4" fill="#14b8a6"/>
+    <rect class="bar r4" x="206" y="110" width="14" height="58" rx="4" fill="#f59e0b"/>
+  </g>
+  <!-- workflow card -->
+  <rect x="244" y="88" width="102" height="92" rx="10" fill="#f7f9fe" stroke="#e7ebf5"/>
+  <path id="wf" d="M262 108 H328 M262 134 H300 M300 134 V160 H328" fill="none" stroke="#c7d2fe" stroke-width="2"/>
+  <circle cx="262" cy="108" r="7" fill="#7c3aed"/><circle cx="328" cy="108" r="7" fill="#06b6d4"/>
+  <circle cx="262" cy="134" r="7" fill="#14b8a6"/><circle class="pulse" cx="328" cy="160" r="5" fill="#ec4899"/>
+  <circle class="pip" r="3.5" fill="#7c3aed"><animateMotion dur="3s" repeatCount="indefinite" path="M262 108 H328"/></circle>
+  <!-- kpi row -->
+  <rect x="126" y="190" width="108" height="56" rx="10" fill="#eafcff"/>
+  <rect x="244" y="190" width="102" height="56" rx="10" fill="#fff4e8"/>
+  <g fill="#0e7490" font-family="'Space Grotesk',sans-serif" font-weight="700"><text x="140" y="216" font-size="16">98%</text></g>
+  <g fill="#b45309" font-family="'Space Grotesk',sans-serif" font-weight="700"><text x="258" y="216" font-size="16">24</text></g>
+  <g fill="#7c8299" font-family="'Segoe UI',sans-serif" font-size="8"><text x="140" y="230">On-time</text><text x="258" y="230">Open jobs</text></g>
+</svg>

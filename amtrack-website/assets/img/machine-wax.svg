@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Illustration of an inkjet wax-pattern printer for investment casting">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1ff"/><stop offset="1" stop-color="#dbe2ff"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="wax" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+    <style>
+      .car{animation:mv 3.4s ease-in-out infinite}@keyframes mv{0%,100%{transform:translateX(-40px)}50%{transform:translateX(40px)}}
+      .d1{animation:dp 1.2s linear infinite}.d2{animation:dp 1.2s linear infinite .4s}.d3{animation:dp 1.2s linear infinite .8s}
+      @keyframes dp{0%{transform:translateY(0);opacity:1}90%,100%{transform:translateY(30px);opacity:0}}
+    </style>
+  </defs>
+  <ellipse cx="200" cy="276" rx="135" ry="12" fill="#c7d2fe" opacity=".5"/>
+  <!-- frame -->
+  <rect x="84" y="60" width="16" height="184" rx="6" fill="url(#acc)"/>
+  <rect x="300" y="60" width="16" height="184" rx="6" fill="url(#acc)"/>
+  <!-- carriage rail -->
+  <rect x="92" y="66" width="216" height="14" rx="6" fill="url(#acc)"/>
+  <!-- printhead carriage (moving) -->
+  <g class="car">
+    <rect x="176" y="80" width="48" height="30" rx="5" fill="#312e81"/>
+    <rect x="184" y="86" width="32" height="10" rx="2" fill="#a5b4fc"/>
+    <g fill="url(#wax)">
+      <circle class="d1" cx="188" cy="116" r="3.5"/>
+      <circle class="d2" cx="200" cy="116" r="3.5"/>
+      <circle class="d3" cx="212" cy="116" r="3.5"/>
+    </g>
+  </g>
+  <!-- amber wax pattern on build tray -->
+  <g fill="url(#wax)">
+    <rect x="164" y="176" width="72" height="24" rx="4"/>
+    <rect x="176" y="160" width="48" height="18" rx="4" opacity=".9"/>
+    <rect x="188" y="146" width="24" height="16" rx="3" opacity=".78"/>
+  </g>
+  <g stroke="#fff" stroke-width="1.2" opacity=".5"><line x1="170" y1="188" x2="230" y2="188"/><line x1="182" y1="168" x2="218" y2="168"/></g>
+  <!-- build tray -->
+  <rect x="132" y="200" width="136" height="22" rx="7" fill="#cbf3fa" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="100" y="226" width="200" height="24" rx="8" fill="url(#body)" stroke="#c7d2fe"/>
+</svg>

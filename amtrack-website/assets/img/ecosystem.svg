@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="AMTrack connected ecosystem: machines, materials, software and support around one system">
+  <defs>
+    <linearGradient id="gP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="gC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <linearGradient id="gT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="gW" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+    <linearGradient id="gK" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ec4899"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <style>
+      .lbl{font:600 12px 'Segoe UI',system-ui,sans-serif;fill:#0f1729}
+      .hub{font:700 16px 'Space Grotesk','Segoe UI',sans-serif;fill:#fff}
+      .sub{font:600 9px 'Segoe UI',sans-serif;fill:#e5e9ff}
+      .flow{stroke-dasharray:5 11;animation:dash 2.4s linear infinite}
+      @keyframes dash{to{stroke-dashoffset:-64}}
+      .ring{transform-origin:200px 170px;animation:ring 3s ease-out infinite}
+      @keyframes ring{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(1.7)}}
+      .node{animation:bob 5s ease-in-out infinite}
+      .n2{animation-delay:.7s}.n3{animation-delay:1.4s}.n4{animation-delay:2.1s}
+      @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    </style>
+  </defs>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round">
+    <line x1="200" y1="170" x2="200" y2="72" stroke="#dbe0ff"/>
+    <line x1="200" y1="170" x2="316" y2="170" stroke="#c3f5ea"/>
+    <line x1="200" y1="170" x2="200" y2="268" stroke="#c9ecfd"/>
+    <line x1="200" y1="170" x2="84" y2="170" stroke="#fbd7ea"/>
+    <line class="flow" x1="200" y1="170" x2="200" y2="72" stroke="#6366f1"/>
+    <line class="flow" x1="200" y1="170" x2="316" y2="170" stroke="#14b8a6"/>
+    <line class="flow" x1="200" y1="170" x2="200" y2="268" stroke="#06b6d4"/>
+    <line class="flow" x1="200" y1="170" x2="84" y2="170" stroke="#ec4899"/>
+  </g>
+  <circle class="ring" cx="200" cy="170" r="36" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <circle cx="200" cy="170" r="36" fill="url(#gP)"/>
+  <text class="hub" x="200" y="168" text-anchor="middle">AM</text>
+  <text class="sub" x="200" y="184" text-anchor="middle">TRACK</text>
+  <g class="node"><circle cx="200" cy="60" r="27" fill="url(#gW)"/><text class="lbl" x="200" y="28" text-anchor="middle">Machines</text></g>
+  <g class="node n2"><circle cx="330" cy="170" r="27" fill="url(#gT)"/><text class="lbl" x="330" y="214" text-anchor="middle">Materials</text></g>
+  <g class="node n3"><circle cx="200" cy="280" r="27" fill="url(#gC)"/><text class="lbl" x="200" y="322" text-anchor="middle">Software</text></g>
+  <g class="node n4"><circle cx="70" cy="170" r="27" fill="url(#gK)"/><text class="lbl" x="70" y="126" text-anchor="middle">Support</text></g>
+</svg>

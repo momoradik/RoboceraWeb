@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Illustration of a CNC and extrusion machine">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1ff"/><stop offset="1" stop-color="#dbe2ff"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="part" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+    <style>
+      .spin{animation:sp 1s linear infinite;transform-origin:200px 150px}@keyframes sp{to{transform:rotate(360deg)}}
+      .path{stroke-dasharray:6 6;animation:dash 1.6s linear infinite}@keyframes dash{to{stroke-dashoffset:-24}}
+    </style>
+  </defs>
+  <ellipse cx="200" cy="276" rx="135" ry="12" fill="#c7d2fe" opacity=".5"/>
+  <!-- gantry uprights -->
+  <rect x="72" y="70" width="18" height="170" rx="6" fill="url(#acc)"/>
+  <rect x="310" y="70" width="18" height="170" rx="6" fill="url(#acc)"/>
+  <!-- gantry beam -->
+  <rect x="72" y="66" width="256" height="26" rx="9" fill="url(#acc)"/>
+  <!-- carriage + vertical spindle -->
+  <rect x="180" y="88" width="40" height="22" rx="5" fill="#312e81"/>
+  <rect x="192" y="108" width="16" height="42" rx="5" fill="url(#acc)"/>
+  <g class="spin">
+    <rect x="196" y="150" width="8" height="18" rx="2" fill="#94a3b8"/>
+    <polygon points="193,168 207,168 200,182" fill="#64748b"/>
+    <line x1="200" y1="152" x2="200" y2="180" stroke="#e0e7ff" stroke-width="1.4"/>
+  </g>
+  <!-- workpiece clamped on bed -->
+  <rect x="150" y="190" width="100" height="26" rx="4" fill="url(#part)"/>
+  <path class="path" d="M158 203 H242" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/>
+  <!-- clamps -->
+  <rect x="138" y="186" width="16" height="34" rx="3" fill="#4338ca"/>
+  <rect x="246" y="186" width="16" height="34" rx="3" fill="#4338ca"/>
+  <!-- bed -->
+  <rect x="120" y="216" width="160" height="20" rx="7" fill="#cbf3fa" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="100" y="240" width="200" height="24" rx="8" fill="url(#body)" stroke="#c7d2fe"/>
+</svg>

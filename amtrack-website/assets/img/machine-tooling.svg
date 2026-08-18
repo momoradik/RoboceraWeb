@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Illustration of jigs, fixtures and tooling">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1ff"/><stop offset="1" stop-color="#dbe2ff"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="part" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+    <style>
+      .clampL{animation:cl 3s ease-in-out infinite;transform-origin:118px 150px}.clampR{animation:cr 3s ease-in-out infinite;transform-origin:282px 150px}
+      @keyframes cl{0%,100%{transform:translateX(0)}50%{transform:translateX(9px)}}
+      @keyframes cr{0%,100%{transform:translateX(0)}50%{transform:translateX(-9px)}}
+      .chk{animation:pl 2.2s ease-in-out infinite;transform-origin:300px 96px}@keyframes pl{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.18);opacity:1}}
+    </style>
+  </defs>
+  <ellipse cx="200" cy="276" rx="135" ry="12" fill="#c7d2fe" opacity=".5"/>
+  <!-- baseplate -->
+  <rect x="70" y="196" width="260" height="34" rx="8" fill="url(#acc)"/>
+  <rect x="70" y="230" width="260" height="16" rx="6" fill="url(#body)" stroke="#c7d2fe"/>
+  <!-- locating pins -->
+  <rect x="150" y="176" width="10" height="24" rx="3" fill="#4338ca"/>
+  <rect x="240" y="176" width="10" height="24" rx="3" fill="#4338ca"/>
+  <circle cx="155" cy="176" r="6" fill="#a5b4fc"/>
+  <circle cx="245" cy="176" r="6" fill="#a5b4fc"/>
+  <!-- workpiece held on fixture -->
+  <rect x="150" y="150" width="100" height="40" rx="5" fill="url(#part)"/>
+  <g stroke="#fff" stroke-width="1.2" opacity=".5"><line x1="160" y1="170" x2="240" y2="170"/></g>
+  <!-- left clamp -->
+  <g class="clampL">
+    <rect x="96" y="140" width="26" height="14" rx="3" fill="#312e81"/>
+    <rect x="104" y="154" width="10" height="46" rx="3" fill="url(#acc)"/>
+  </g>
+  <!-- right clamp -->
+  <g class="clampR">
+    <rect x="278" y="140" width="26" height="14" rx="3" fill="#312e81"/>
+    <rect x="286" y="154" width="10" height="46" rx="3" fill="url(#acc)"/>
+  </g>
+  <!-- green check pulse (verified fixture) -->
+  <g class="chk">
+    <circle cx="300" cy="96" r="18" fill="#10b981"/>
+    <path d="M291 96 l6 7 12 -14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
